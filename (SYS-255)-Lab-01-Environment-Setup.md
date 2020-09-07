@@ -1,4 +1,4 @@
-This was a lot of review honestly, not much new content for me. The main new thing was working with vSphere and the firewall.
+_This was a lot of review honestly, not much new content for me. The main new thing was working with vSphere and the firewall._
 
 Reviewed various concepts and commands such as ping, tracert, LAN, WAN, VLAN, MAC addressing.
 
@@ -6,7 +6,7 @@ Reviewed RFC 1918 as I had forgotten about it, it's the addressing scheme standa
 [IETF source](https://tools.ietf.org/html/rfc1918)
 
 
-Some configs to remember:
+_Some configs to remember:_
 
 collin.westgate network assignment: 10.0.17.104
 
