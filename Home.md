@@ -6,3 +6,5 @@ For now this is going to contain an about page and pages for classes/labs, will 
 
 * [About](https://github.com/collin-westgate/Tech-Journal/wiki/About)
 * [SYS-255-02](https://github.com/collin-westgate/Tech-Journal/wiki/SYS-255-02)
+  
+Labs:  
