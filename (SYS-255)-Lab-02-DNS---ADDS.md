@@ -1,6 +1,6 @@
 _Mainly review, had only worked with ADDS a long time ago so this was a great refresher._
 
-Set up DNS and ADDS for my virtual class environment, reviewing DNS and active directory as a whole.
+Set up DNS and ADDS for my virtual class environment, reviewing DNS and active directory as a whole.  
 _Will most likely further review ADDS on my own if we don't end up covering it more, but I expect we will._
 
 Configs to remember:  
