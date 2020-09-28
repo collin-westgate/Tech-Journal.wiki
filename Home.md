@@ -11,4 +11,5 @@ For now this is going to contain an about page and pages for classes/labs, will 
 SYS-255:  
 [Lab 01 Environment Setup](https://github.com/collin-westgate/Tech-Journal/wiki/(SYS-255)-Lab-01-Environment-Setup)  
 [Lab 02 DNS ADDS](https://github.com/collin-westgate/Tech-Journal/wiki/(SYS-255)-Lab-02-DNS---ADDS)  
-[Lab 03 Linux](https://github.com/collin-westgate/Tech-Journal/wiki/(SYS-255)-Lab-03-Linux)
+[Lab 03 Linux](https://github.com/collin-westgate/Tech-Journal/wiki/(SYS-255)-Lab-03-Linux)  
+[Lab 04 DHCP](https://github.com/collin-westgate/Tech-Journal/wiki/(SYS-255)-Lab-04-DHCP)
