@@ -8,4 +8,4 @@ Learned the usage of firewall-cmd
   
 Configs to remember:  
 DHCP Configs:  
-![](https://gyazo.com/f9345e6a1cfc84f186578cb4e0d3b496)
+https://gyazo.com/f9345e6a1cfc84f186578cb4e0d3b496
