@@ -4,7 +4,7 @@ Configured my CentOS Linux server to act as a DHCP server for other virtual mach
   
 Learned the usage of systemctl  
 Learned the location of the dhcpd.conf file for configuring DHCP (/etc/dhcp/...)  
-Learned the usage of firewall-cmd  
+Learned the usage of firewall-cmd (used with firewall-cmd --add-service=dhcp --permanent, firewall-cmd --reload and firewall-cmd --list-all)  
   
 Configs to remember:  
 DHCP Configs:  
