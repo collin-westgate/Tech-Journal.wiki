@@ -17,4 +17,4 @@ This line:
 To this line:  
 PermitRootLogin no  
 
-Restart the sshd service (or entire machine) and you should find you are no longer able to ssh root@(linuxserver), it will give you Permission Denied.  
+Restart the sshd service (systemctl restart sshd, or just do the entire machine) and you should find you are no longer able to ssh root@(linuxserver), it will give you Permission Denied.  
