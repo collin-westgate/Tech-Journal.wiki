@@ -17,5 +17,7 @@ Directory label, will be - if not directory
 groupadd (group): add the group  
 usermod -aG (group) (user): add a user to a group   
 chgrp (group) (file/directory): change the group of a file or directory  
-chmod (owner(u)/group(g)/other(o))(+/-/=)(r/w/x) (file/directory): Change the permissions on a file or directory
-id: check groups
+chmod (owner(u)/group(g)/other(o))(+/-/=)(r/w/x) (file/directory): Change the permissions on a file or directory 
+chmod note: Can also use three bits in place of rwx, 100 being r, 010 being w, 001 being x, adding up to permissions such as 0660 meaning -rw-rw--- or 1762 meaning drwxrw--w- 
+id: check groups  
+
