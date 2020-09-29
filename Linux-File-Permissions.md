@@ -18,4 +18,4 @@ groupadd (group): add the group
 usermod -aG (group) (user): add a user to a group   
 chgrp (group) (file/directory): change the group of a file or directory  
 chmod (owner(u)/group(g)/other(o))(+/-/=)(r/w/x) (file/directory): Change the permissions on a file or directory
-
+id: check groups
