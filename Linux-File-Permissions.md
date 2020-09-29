@@ -5,10 +5,10 @@ useradd (user): add the user
 passwd (user: give them a password   
   
 drwxrwxrwx in the first column when using ls -ld, rwx stands for read, write, execute. Each of these are permissions for:  
-^ ^ ^  ^  
-^ ^ ^  Other (everyone else)  
-^ ^ Group  
-^ File owner  
+| |  |   |  
+| |  |  Other (everyone else)  
+| | Group  
+| File owner  
 Directory label, will be - if not directory  
 
 
