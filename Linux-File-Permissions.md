@@ -1,6 +1,6 @@
 To work with users, groups and file permissions, remember these things:  
   
-**To create a user creation and management:**
+**To create a user creation and management:**  
 useradd (user): add the user  
 passwd (user: give them a password   
   
