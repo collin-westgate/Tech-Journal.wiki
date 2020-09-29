@@ -12,8 +12,8 @@ drwxrwxrwx in the first column when using ls -ld, rwx stands for read, write, ex
 Directory label, will be - if not directory  
 
 
-**For group creation and management:**
+**For group creation and management:**  
 groupadd (group): add the group  
-usermod -aG (group) (user): add a user to a group  
-chgrp (group) (file/directory): change the group of a file or directory
+usermod -aG (group) (user): add a user to a group   
+chgrp (group) (file/directory): change the group of a file or directory  
 chmod (owner(u)/group(g)/other(o))(+/-/=)(r/w/x) (file/directory): Change the permissions on a file or directory
