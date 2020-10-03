@@ -1,6 +1,6 @@
 # Collin Westgate's Tech Journal
 
-## W.I.P for the moment, will most likely be updating this with further information this week to get it up to snuff.
+## W.I.P
 
 For now this is going to contain an about page and pages for classes/labs, will be updated soon with further info.
 
