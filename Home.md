@@ -12,4 +12,5 @@ SYS-255:
 [Lab 01 Environment Setup](https://github.com/collin-westgate/Tech-Journal/wiki/(SYS-255)-Lab-01-Environment-Setup)  
 [Lab 02 DNS ADDS](https://github.com/collin-westgate/Tech-Journal/wiki/(SYS-255)-Lab-02-DNS---ADDS)  
 [Lab 03 Linux](https://github.com/collin-westgate/Tech-Journal/wiki/(SYS-255)-Lab-03-Linux)  
-[Lab 04 DHCP](https://github.com/collin-westgate/Tech-Journal/wiki/(SYS-255)-Lab-04-DHCP)
+[Lab 04 DHCP](https://github.com/collin-westgate/Tech-Journal/wiki/(SYS-255)-Lab-04-DHCP)  
+[Lab 05 ADDS](https://github.com/collin-westgate/Tech-Journal/wiki/(SYS-255)-Lab-05-ADDS)
