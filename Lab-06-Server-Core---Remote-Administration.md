@@ -4,7 +4,6 @@ Configured fs01-collin as a file server on Windows Server Core, and used remote 
 All new material, learned a lot about it.  
   
   
-***
 
 Configs to remember:  
   
