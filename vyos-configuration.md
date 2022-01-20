@@ -1,7 +1,7 @@
 Per the lab:  
 vyOS is a fully functional but console based network appliance and it is a favorite among networking and security professionals.  
   
-# Setting the hostname:  
+### Setting the hostname:  
   
 configure  
 set system host-name fw1-collinwestgate
@@ -9,7 +9,7 @@ commit
 save  
 exit  
   
-# Interfaces:  
+### Interfaces:  
 Set descriptions:  
 configure  
 set interfaces ethernet eth0 description SEC350-WAN  
@@ -20,12 +20,12 @@ exit
 Set IPs:  
 set interfaces ethernet ethX address IPADDRESS/MASK  
   
-# Gateway and dns:  
+### Gateway and dns:  
   
 set protocols static route 0.0.0.0/0 next-hop 10.0.17.2  
 set system name-server 10.0.17.2  
   
-# nat and dns forwarding:  
+### nat and dns forwarding:  
   
 NAT:  
 configure  
