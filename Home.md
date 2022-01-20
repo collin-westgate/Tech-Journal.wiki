@@ -3,7 +3,7 @@
 * [About](https://github.com/collin-westgate/Tech-Journal/wiki/About)
 * [SYS-255-02](https://github.com/collin-westgate/Tech-Journal/wiki/SYS-255-02)
   
-### Labs:  
+### Labs/Articles:  
 SYS-255:  
 [Lab 01 Environment Setup](https://github.com/collin-westgate/Tech-Journal/wiki/(SYS-255)-Lab-01-Environment-Setup)  
 [Lab 02 DNS ADDS](https://github.com/collin-westgate/Tech-Journal/wiki/(SYS-255)-Lab-02-DNS---ADDS)  
