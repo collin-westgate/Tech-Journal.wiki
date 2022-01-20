@@ -13,5 +13,5 @@ SYS-255:
 [Lab 06 Server Core, Remote Administration](https://github.com/collin-westgate/Tech-Journal/wiki/(SYS-255)-Lab-06-Server-Core,-Remote-Administration)  
 [Lab 07 Apache](https://github.com/collin-westgate/Tech-Journal/wiki/(SYS-255)-Lab-07-Apache)
 
-SEC-350:
+SEC-350:  
 [vyos configuration](https://github.com/collin-westgate/Tech-Journal/wiki/vyos-configuration)
