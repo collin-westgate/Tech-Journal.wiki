@@ -1,11 +1,44 @@
 Per the lab:  
 vyOS is a fully functional but console based network appliance and it is a favorite among networking and security professionals.  
   
-Setting the hostname:  
+# Setting the hostname:  
   
-Interfaces:  
+configure  
+set system host-name fw1-collinwestgate
+commit  
+save  
+exit  
   
-Gateway and dns:  
+# Interfaces:  
+Set descriptions:  
+configure  
+set interfaces ethernet eth0 description SEC350-WAN  
+commit  
+save  
+exit  
   
-nat and dns forwarding:
+Set IPs:  
+set interfaces ethernet ethX address IPADDRESS/MASK  
   
+# Gateway and dns:  
+  
+set protocols static route 0.0.0.0/0 next-hop 10.0.17.2  
+set system name-server 10.0.17.2  
+  
+# nat and dns forwarding:  
+  
+NAT:  
+configure  
+set nat source rule 10 description "NAT FROM DMZ to WAN"  
+set nat source rule 10 outbound-interface eth0  
+set nat source rule 10 source address 172.16.50.0/29  
+set nat source rule 10 translation address masquerade  
+commit  
+save  
+
+DNS forwarding:  
+set service dns forwarding listen-address 172.16.50.2  
+set service dns forwarding allow-from 172.16.50.0/29  
+set service dns forwarding system  
+commit  
+save  
