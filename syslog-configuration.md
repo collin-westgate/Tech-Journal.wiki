@@ -1,4 +1,4 @@
-## To create the syslog server and client:
+### To create the syslog server and client:
 
 ### Opening up port 514:
 sudo firewall-cmd --zone=public --permanent --add-port=514/tcp
