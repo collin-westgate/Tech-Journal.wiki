@@ -14,4 +14,5 @@ SYS-255:
 [Lab 07 Apache](https://github.com/collin-westgate/Tech-Journal/wiki/(SYS-255)-Lab-07-Apache)
 
 SEC-350:  
-[vyos configuration](https://github.com/collin-westgate/Tech-Journal/wiki/vyos-configuration)
+[vyos configuration](https://github.com/collin-westgate/Tech-Journal/wiki/vyos-configuration)  
+[syslog configuration](https://github.com/collin-westgate/Tech-Journal/wiki/syslog-configuration)  
