@@ -1,5 +1,8 @@
 ### To set up Graylog:  
   
+sudo yum install epel-release  
+sudo yum install pwgen  
+
 ### Get java:  
   
 sudo yum install java-<version_number>-openjdk-headless.x86_64  
@@ -47,4 +50,28 @@ sudo systemctl restart elasticsearch.service
 sudo systemctl --type=service --state=active | grep elasticsearch  
   
   
+### Install Graylog:  
+sudo rpm -Uvh https://packages.graylog2.org/repo/packages/graylog-4.2-repository_latest.rpm  
+sudo yum install graylog-server graylog-enterprise-plugins graylog-integrations-plugins graylog-enterprise-integrations-plugins  
 
+
+### Add configs:  
+Inside of /etc/graylog/server/server.conf  
+Add password_secret by using:  
+pwgen -N 1 -s 96  
+  
+To set root_password_sha2:  
+echo -n "Enter Password: " && head -1 </dev/stdin | tr -d '\n' | sha256sum | cut -d" " -f1  
+  
+http_bind_address=172.16.50.5:9000 (in this case)  
+UNCOMMENT THIS LINE ^^^  
+  
+sudo systemctl daemon-reload  
+sudo systemctl enable graylog-server.service  
+sudo systemctl start graylog-server.service  
+sudo systemctl --type=service --state=active | grep graylog  
+
+sudo firewall-cmd --zone=public --permanent --add-port=514/tcp  
+sudo firewall-cmd --reload  
+  
+LOG IN USING admin AND THE SET PASSWORD  
