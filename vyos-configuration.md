@@ -42,3 +42,16 @@ set service dns forwarding allow-from 172.16.50.0/29
 set service dns forwarding system  
 commit  
 save  
+  
+Change default password:  
+configure  
+set system login user vyos authentication plaintext-password [password]  
+commit  
+save  
+  
+Enable SSH:
+configure  
+set service ssh  
+commit  
+save  
+  
