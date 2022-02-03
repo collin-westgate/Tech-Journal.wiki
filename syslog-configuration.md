@@ -20,5 +20,21 @@ $InputTCPServerRun 514
 sudo nano /etc/rsyslog.d/sec350.conf  
 user.notice @172.16.50.5  
   
+### File configurations for log01:
+pull from https://raw.githubusercontent.com/gmcyber/sec350-share/main/03-sec350.conf  
+sudo -i  
+cd /etc/rsyslog.d/  
+wget https://raw.githubusercontent.com/gmcyber/sec350-share/main/03-sec350.conf  
+check with cat 03-sec350.conf  
+  
+### Log authpriv messages  
+In /etc/rsyslog.d/sec350.conf:  
+authpriv.* @172.16.50.5  
+  
+To send authentication messages from fw01 to log01:  
+set system syslog host 172.16.50.5 facility authpriv level info  
+commit  
+save  
+
 
 
