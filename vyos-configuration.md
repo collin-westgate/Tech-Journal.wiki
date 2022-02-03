@@ -57,3 +57,13 @@ set service ssh
 commit  
 save  
   
+On the system SSH-ing in:  
+  
+mkdir –p $HOME/.ssh  
+chmod 0700 $HOME/.ssh  
+ssh-keygen  
+ssh-copy-id username@<server_IP>  
+  
+### Reflections:  
+Had some difficulty remembering how specifically to set up SSH, but beyond that it's been smooth sailing with vyos.  
+
