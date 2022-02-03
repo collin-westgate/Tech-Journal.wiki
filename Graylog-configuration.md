@@ -75,8 +75,13 @@ sudo firewall-cmd --zone=public --permanent --add-port=514/tcp
 sudo firewall-cmd --reload  
   
 LOG IN USING admin AND THE SET PASSWORD  
-
-
+  
+  
+sudo firewall-cmd --zone=public --permanent --add-port=1514/tcp  
+sudo firewall-cmd --reload  
+  
+change /etc/rsyslog.d/sec350.conf in web01 to include :1514 after IPs  
+  
 ### Some reflections:  
   
 Had some difficulties with the installation documentation, a couple things being missing or not mentioned such as the default log-in or that the "action.auto_create_index: false" line for elasticsearch which you're supposed to uncomment isn't actually present, might be outdated.
