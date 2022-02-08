@@ -16,4 +16,5 @@ SYS-255:
 SEC-350:  
 [vyos configuration](https://github.com/collin-westgate/Tech-Journal/wiki/vyos-configuration)  
 [syslog configuration](https://github.com/collin-westgate/Tech-Journal/wiki/syslog-configuration)  
-[Graylog configuration](https://github.com/collin-westgate/Tech-Journal/wiki/Graylog-configuration)
+[Graylog configuration](https://github.com/collin-westgate/Tech-Journal/wiki/Graylog-configuration)  
+[Time configuration](https://github.com/collin-westgate/Tech-Journal/wiki/Time-Configuration)
