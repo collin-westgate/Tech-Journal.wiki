@@ -4,7 +4,7 @@ vyOS is a fully functional but console based network appliance and it is a favor
 ### Setting the hostname:  
   
 configure  
-set system host-name fw1-collinwestgate
+set system host-name fw1-collinwestgate  
 commit  
 save  
 exit  
