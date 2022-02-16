@@ -125,6 +125,9 @@ set firewall name WAN-to-LAN rule 1 state established enable
   
 ### fw-mgmt:  
   
+set zone-policy zone LAN interface eth0  
+set zone-policy zone MGMT interface eth1  
+  
 set firewall name LAN-TO-MGMT default-action drop  
 set firewall name LAN-TO-MGMT enable-default-log  
 set firewall name MGMT-TO-LAN default-action drop  
@@ -142,3 +145,4 @@ set firewall name LAN-to-MGMT rule 15 action accept
 set firewall name LAN-to-MGMT rule 15 destination address 172.16.200.10  
 set firewall name LAN-to-MGMT rule 15 protocol icmp  
   
+set firewall name MGMT-to-LAN rule 10 action accept  
