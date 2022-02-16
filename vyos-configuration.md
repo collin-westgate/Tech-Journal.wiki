@@ -146,3 +146,5 @@ set firewall name LAN-to-MGMT rule 15 destination address 172.16.200.10
 set firewall name LAN-to-MGMT rule 15 protocol icmp  
   
 set firewall name MGMT-to-LAN rule 10 action accept  
+### Reflections (4.1 and 4.2)  
+Labs that looked relatively difficult, but ended up alright. Just setting a few things and making sure connections work, I didn't really run into many issues.  
