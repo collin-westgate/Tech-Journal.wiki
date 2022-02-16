@@ -70,8 +70,8 @@ Had some difficulty remembering how specifically to set up SSH, but beyond that 
   
 ## Firewall Setup (starting from Lab 4.2)
   
-Zone policies:  
-fw01:  
+###Zone policies:  
+###fw01:  
 set zone-policy zone WAN interface eth0  
 set zone-policy zone DMZ interface eth1  
 set zone-policy zone LAN interface eth2  
@@ -119,3 +119,5 @@ set firewall name LAN-to-WAN rule 10 action accept
 
 set firewall name WAN-to-LAN rule 1 action accept  
 set firewall name WAN-to-LAN rule 1 state established enable  
+  
+###fw-mgmt:  
