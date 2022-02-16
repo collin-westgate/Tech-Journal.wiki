@@ -66,4 +66,8 @@ ssh-copy-id username@<server_IP>
   
 ### Reflections:  
 Had some difficulty remembering how specifically to set up SSH, but beyond that it's been smooth sailing with vyos.  
-
+  
+  
+## Firewall Setup (starting from Lab 4.2)
+  
+Zone policies:  
