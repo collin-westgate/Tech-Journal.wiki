@@ -71,3 +71,51 @@ Had some difficulty remembering how specifically to set up SSH, but beyond that 
 ## Firewall Setup (starting from Lab 4.2)
   
 Zone policies:  
+fw01:  
+set zone-policy zone WAN interface eth0  
+set zone-policy zone DMZ interface eth1  
+set zone-policy zone LAN interface eth2  
+  
+set firewall name WAN-to-DMZ default-action drop  
+set firewall name WAN-to-DMZ enable-default-log  
+set firewall name DMZ-to-WAN default-action drop  
+set firewall name DMZ-to-WAN enable-default-log  
+set zone-policy zone DMZ from WAN firewall name WAN-to-DMZ  
+set zone-policy zone WAN from DMZ firewall name DMZ-to-WAN  
+  
+set firewall name WAN-to-DMZ rule 10 action accept  
+set firewall name WAN-to-DMZ rule 10 destination address 172.16.50.3  
+set firewall name WAN-to-DMZ rule 10 destination port 80  
+set firewall name WAN-to-DMZ rule 10 protocol tcp  
+set firewall name WAN-to-DMZ rule 10 description "Allow WAN access to Web01 HTTP"  
+  
+set firewall name DMZ-to-WAN rule 1 action accept  
+set firewall name DMZ-to-WAN rule 1 state established enable  
+  
+set firewall name DMZ-TO-LAN default-action drop  
+set firewall name DMZ-TO-LAN enable-default-log  
+set firewall name LAN-TO-DMZ default-action drop  
+set firewall name LAN-TO-DMZ enable-default-log  
+set zone-policy zone DMZ from LAN firewall name LAN-TO-DMZ  
+set zone-policy zone LAN from DMZ firewall name DMZ-TO-LAN  
+  
+set firewall name LAN-to-DMZ rule 10 action accept  
+set firewall name LAN-to-DMZ rule 10 destination address 172.16.50.3  
+set firewall name LAN-to-DMZ rule 10 destination port 80  
+set firewall name LAN-to-DMZ rule 10 protocol tcp  
+set firewall name LAN-to-DMZ rule 10 description "Allow LAN access to Web01 HTTP"  
+
+set firewall name DMZ-to-LAN rule 1 action accept  
+set firewall name DMZ-to-LAN rule 1 state established enable  
+
+set firewall name LAN-TO-WAN default-action drop  
+set firewall name LAN-TO-WAN enable-default-log  
+set firewall name WAN-TO-LAN default-action drop  
+set firewall name WAN-TO-LAN enable-default-log  
+set zone-policy zone WAN from LAN firewall name LAN-TO-WAN  
+set zone-policy zone LAN from WAN firewall name WAN-TO-LAN  
+  
+set firewall name LAN-to-WAN rule 10 action accept  
+
+set firewall name WAN-to-LAN rule 1 action accept  
+set firewall name WAN-to-LAN rule 1 state established enable  
