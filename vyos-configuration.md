@@ -158,4 +158,4 @@ set service ssh loglevel verbose
 set system syslog host 172.16.200.10 facility kern level debug  
 set system syslog host 172.16.200.10 format octet-counted  
 set system syslog host 172.16.200.10 port 1514  
-
+sudo systemctl restart rsyslog  
