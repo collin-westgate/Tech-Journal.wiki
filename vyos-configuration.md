@@ -154,7 +154,7 @@ Labs that looked relatively difficult, but ended up alright. Just setting a few 
 delete service ssh listen-address 0.0.0.0  
 set service ssh listen-address 172.16.150.2  
 set service ssh loglevel verbose  
-
+  
 ### fwmgmt-01 ssh:  
 delete service ssh listen-address 0.0.0.0  
 set service ssh listen-address 172.16.200.2  
@@ -165,11 +165,11 @@ set system syslog host 172.16.200.10 facility kern level debug
 set system syslog host 172.16.200.10 format octet-counted  
 set system syslog host 172.16.200.10 port 1514  
 sudo systemctl restart rsyslog  
-
+  
 ### fw01 allow mgmt01 ssh to web01  
 set firewall name LAN-to-DMZ rule 15 action accept 
-set firewall name LAN-to-DMZ rule 15 destination address 172.16.50.3
-set firewall name LAN-to-DMZ rule 15 source address 172.16.150.3
+set firewall name LAN-to-DMZ rule 15 destination address 172.16.50.3  
+set firewall name LAN-to-DMZ rule 15 source address 172.16.150.3  
 set firewall name LAN-to-DMZ rule 15 destination port 22  
 set firewall name LAN-to-DMZ rule 15 protocol tcp  
   
