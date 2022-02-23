@@ -148,3 +148,14 @@ set firewall name LAN-to-MGMT rule 15 protocol icmp
 set firewall name MGMT-to-LAN rule 10 action accept  
 ### Reflections (4.1 and 4.2)  
 Labs that looked relatively difficult, but ended up alright. Just setting a few things and making sure connections work, I didn't really run into many issues.  
+  
+  
+### fw01 ssh:  
+set service ssh listen-address 172.16.150.2  
+set service ssh loglevel verbose  
+  
+### fw01 and fwmgmt-01 new facility and level:  
+set system syslog host 172.16.200.10 facility kern level debug  
+set system syslog host 172.16.200.10 format octet-counted  
+set system syslog host 172.16.200.10 port 1514  
+
