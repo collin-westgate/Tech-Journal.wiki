@@ -151,7 +151,13 @@ Labs that looked relatively difficult, but ended up alright. Just setting a few 
   
   
 ### fw01 ssh:  
+delete service ssh listen-address 0.0.0.0  
 set service ssh listen-address 172.16.150.2  
+set service ssh loglevel verbose  
+
+### fwmgmt-01 ssh:  
+delete service ssh listen-address 0.0.0.0  
+set service ssh listen-address 172.16.200.2  
 set service ssh loglevel verbose  
   
 ### fw01 and fwmgmt-01 new facility and level:  
