@@ -38,3 +38,5 @@ Add-DnsServerResourceRecordPtr -Name "wks01-collinwestgate" -PtrDomainName "coll
 log01:  
 Add-DnsServerResourceRecordA -Name log01-collinwestgate -ZoneName collinwestgate.local -IPv4Address 172.16.200.10  
 Add-DnsServerResourceRecordPtr -Name "log01-collinwestgate" -PtrDomainName "collinwestgate.local" -ZoneName "0.200.16.172.in-addr.arpa"  
+  
+Don't forget to change log01 DNS to mgm01 (172.16.200.11)!  
