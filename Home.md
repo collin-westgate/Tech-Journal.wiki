@@ -19,3 +19,4 @@ SEC-350:
 [Graylog configuration](https://github.com/collin-westgate/Tech-Journal/wiki/Graylog-configuration)  
 [Time configuration](https://github.com/collin-westgate/Tech-Journal/wiki/Time-Configuration)  
 [ADDS via Powershell](https://github.com/collin-westgate/Tech-Journal/wiki/ADDS-via-Powershell)  
+[Other configs](https://github.com/collin-westgate/Tech-Journal/wiki/Other-Configs)
