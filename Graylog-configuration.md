@@ -100,3 +100,19 @@ wget (github link for sidecar)
 cd 'C:\Program Files\Graylog\sidecar\'  
 ./graylog-sidecar.exe -service install  
 ./graylog-sidecar.exe -service start  
+  
+New winlogbeat collector configuration:  
+# Needed for Graylog  
+fields_under_root: true  
+fields.collector_node_id: ${sidecar.nodeName}  
+fields.gl2_source_collector: ${sidecar.nodeId}  
+  
+output.logstash:  
+   hosts: ["log01:5044"]  
+path:  
+  data: C:\Program Files\Graylog\sidecar\cache\winlogbeat\data  
+  logs: C:\Program Files\Graylog\sidecar\logs  
+tags:  
+ - windows  
+winlogbeat:  
+  event_logs:  
