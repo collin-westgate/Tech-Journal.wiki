@@ -93,3 +93,12 @@ Open up 5044/tcp for log01 to allow winlogbeat:
 
 sudo firewall-cmd --zone=public --permanent --add-port=5044/tcp  
 sudo firewall-cmd --reload  
+  
+Sidecar:  
+wget (github link for sidecar)  
+./sidecar.exe /S -SERVERURL=http://log01:9000/api -APITOKEN=yourapitoken  
+cd 'C:\Program Files\Graylog\sidecar\'  
+./graylog-sidecar.exe -service install  
+./graylog-sidecar.exe -service start  
+.\graylog-sidecar.exe -service install 
+.\graylog-sidecar.exe -service start  
