@@ -50,7 +50,7 @@ set nat destination rule 25 protocol tcp
 set nat destination rule 25 translation address 172.16.50.3  
 set nat destination rule 25 translation port 80  
   
-set nat destination rule 25 description SSH->Jump 
+set nat destination rule 25 description SSH->Jump  
 set nat destination rule 25 destination port 22  
 set nat destination rule 25 inbound-interface eth0  
 set nat destination rule 25 protocol tcp  
@@ -205,3 +205,10 @@ set firewall name LAN-to-MGMT rule 20 destination address 172.16.200.11
 
 ### fw01 and fwmgmt01 allow mgmt01 to ssh into any dmz server:  
 delete firewall name LAN-to-DMZ rule 15 destination address 172.16.50.3  
+
+### fw01 allow SSH into jump  
+set firewall name WAN-to-DMZ rule 15 action accept  
+set firewall name WAN-to-DMZ rule 15 description "Allow SSH to jump"  
+set firewall name WAN-to-DMZ rule 15 destination address 172.16.50.4  
+set firewall name WAN-to-DMZ rule 15 destination port 22  
+set firewall name WAN-to-DMZ rule 15 protocol tcp  
