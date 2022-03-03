@@ -108,7 +108,7 @@ fields.collector_node_id: ${sidecar.nodeName}
 fields.gl2_source_collector: ${sidecar.nodeId}  
   
 output.logstash:  
-   hosts: ["log01:5044"]  
+   hosts: ["log01-collinwestgate:5044"]  
 path:  
   data: C:\Program Files\Graylog\sidecar\cache\winlogbeat\data  
   logs: C:\Program Files\Graylog\sidecar\logs  
