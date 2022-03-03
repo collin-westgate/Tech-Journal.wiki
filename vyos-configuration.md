@@ -188,5 +188,3 @@ set firewall name WAN-to-DMZ rule 1 state established enable
 set firewall name LAN-to-MGMT rule 20 action accept  
 set firewall name LAN-to-MGMT rule 20 source address 172.16.150.50-172.16.150.100  
 set firewall name LAN-to-MGMT rule 20 destination address 172.16.200.11  
-
-set firewall name MGMT-to-LAN rule 10 state established enable  
