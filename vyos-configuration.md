@@ -43,7 +43,19 @@ set service dns forwarding system
 commit  
 save  
 
-(REMEMBER TO ADD NAT FROM 6.1)  
+set nat destination rule 25 description HTTP->WEB01  
+set nat destination rule 25 destination port 80  
+set nat destination rule 25 inbound-interface eth0  
+set nat destination rule 25 protocol tcp  
+set nat destination rule 25 translation address 172.16.50.3  
+set nat destination rule 25 translation port 80  
+  
+set nat destination rule 25 description SSH->Jump 
+set nat destination rule 25 destination port 22  
+set nat destination rule 25 inbound-interface eth0  
+set nat destination rule 25 protocol tcp  
+set nat destination rule 25 translation address 172.16.50.4  
+set nat destination rule 25 translation port 22  
  
 ### SSH  
  
