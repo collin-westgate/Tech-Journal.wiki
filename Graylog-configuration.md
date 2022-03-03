@@ -100,5 +100,3 @@ wget (github link for sidecar)
 cd 'C:\Program Files\Graylog\sidecar\'  
 ./graylog-sidecar.exe -service install  
 ./graylog-sidecar.exe -service start  
-.\graylog-sidecar.exe -service install  
-.\graylog-sidecar.exe -service start  
