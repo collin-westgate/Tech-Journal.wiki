@@ -19,12 +19,12 @@ Add-DnsServerPrimaryZone -NetworkID “172.16.50.0/29” -ReplicationScope “Do
 ### A and PTR  
 (Previously held powershell commands that were wrongly configured, significantly easier to just use wizard in DNS management)  
 (Just add A and PTR for:  
-172.16.50.3  
-172.16.150.2  
-172.16.200.2  
-172.16.200.11  
-172.16.150.50  
-172.16.200.10  
+172.16.50.3 web01  
+172.16.150.2 fw01 (lan interface)  
+172.16.200.2 fwmgmt01 (mgmt interface)  
+172.16.200.11 mgmt01  
+172.16.150.50 wks01  
+172.16.200.10 log01  
 )  
   
 Don't forget to change log01 DNS to mgm01 (172.16.200.11)!  
