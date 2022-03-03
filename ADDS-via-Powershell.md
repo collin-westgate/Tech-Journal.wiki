@@ -28,3 +28,6 @@ Add-DnsServerPrimaryZone -NetworkID “172.16.50.0/29” -ReplicationScope “Do
 )  
   
 Don't forget to change log01 DNS to mgm01 (172.16.200.11)!  
+
+### Some other useful things to note  
+Turn of IE enhanced security config in local server to install chrome!  
