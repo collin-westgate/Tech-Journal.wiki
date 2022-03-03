@@ -113,6 +113,6 @@ path:
   data: C:\Program Files\Graylog\sidecar\cache\winlogbeat\data  
   logs: C:\Program Files\Graylog\sidecar\logs  
 tags:  
- - windows  
+ \- windows  
 winlogbeat:  
   event_logs:  
