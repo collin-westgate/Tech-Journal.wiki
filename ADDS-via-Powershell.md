@@ -21,7 +21,7 @@ Add-DnsServerPrimaryZone -NetworkID “172.16.50.0/29” -ReplicationScope “Do
 (Just add A and PTR for:  
 172.16.50.3  
 172.16.150.2  
-172.16.200.2 
+172.16.200.2  
 172.16.200.11  
 172.16.150.50  
 172.16.200.10  
