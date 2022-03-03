@@ -42,6 +42,8 @@ set service dns forwarding allow-from 172.16.50.0/29
 set service dns forwarding system  
 commit  
 save  
+
+(REMEMBER TO ADD NAT FROM 6.1)  
  
 ### SSH  
  
