@@ -96,7 +96,7 @@ sudo firewall-cmd --reload
   
 Sidecar:  
 wget (github link for sidecar)  
-./sidecar.exe /S -SERVERURL=http://log01:9000/api -APITOKEN=yourapitoken  
+./sidecar.exe /S -SERVERURL=http://log01-collinwestgate:9000/api -APITOKEN=yourapitoken  
 cd 'C:\Program Files\Graylog\sidecar\'  
 ./graylog-sidecar.exe -service install  
 ./graylog-sidecar.exe -service start  
