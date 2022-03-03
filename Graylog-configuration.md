@@ -118,3 +118,4 @@ winlogbeat:
   event_logs:  
   
 In collectors administration, check winlogbeat  
+REMEMBER TO ADD IT WITH CONFIGURE!  
