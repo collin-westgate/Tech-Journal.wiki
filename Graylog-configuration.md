@@ -102,7 +102,7 @@ cd 'C:\Program Files\Graylog\sidecar\'
 ./graylog-sidecar.exe -service start  
   
 New winlogbeat collector configuration:  
-# Needed for Graylog  
+\# Needed for Graylog  
 fields_under_root: true  
 fields.collector_node_id: ${sidecar.nodeName}  
 fields.gl2_source_collector: ${sidecar.nodeId}  
@@ -116,3 +116,5 @@ tags:
  \- windows  
 winlogbeat:  
   event_logs:  
+  
+In collectors administration, check winlogbeat  
