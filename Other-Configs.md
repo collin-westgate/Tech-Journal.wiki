@@ -1,0 +1,1 @@
+sudo ip addr add 172.16.50.4/29 dev ens160  
