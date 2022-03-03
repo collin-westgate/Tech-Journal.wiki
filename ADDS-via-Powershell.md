@@ -1,4 +1,6 @@
 ### Set up ADDS  
+Could use GUI, remember to install AD DS tools!  
+
 Open powershell as administrator  
   
 Add-WindowsFeature AD-Domain-Services  
