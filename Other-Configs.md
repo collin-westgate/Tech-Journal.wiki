@@ -1,3 +1,6 @@
+To capture configs:  
+show configuration commands | grep -v "syslog\|ntp\|login\|console\|config\|hw-id\|loopback\|conntrack"  
+  
 ### Set IP in ubuntu cli:  
 sudo nano /etc/netplan/*.yaml  
 
