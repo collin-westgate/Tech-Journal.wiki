@@ -16,7 +16,9 @@ SSH into jump from mgmt01:
 sudo bash -c 'echo \<key\> > /home/collinwestgate/.ssh/authorized_keys'  
   
 sudo mkdir /home/collinwestgate/.ssh  
-chmod 700 /home/collinwestgate/.ssh  
-chmod 600 /home/collinwestgate/.ssh/authorized_keys  
+sudo chmod 700 /home/collinwestgate/.ssh  
+sudo chmod 600 /home/collinwestgate/.ssh/authorized_keys  
+sudo chown collinwestgate /home/collinwestgate/.ssh  
+sudo chown collinwestgate /home/collinwestgate/.ssh/authorized_keys  
 
 https://ubuntu.com/server/docs/network-dhcp
