@@ -13,6 +13,7 @@ sudo adduser collinwestgate -disabled-password
 In rw01 remoted from mgmt01:  
 ssh-keygen -t rsa -b 4096  
 copy the contents of /home/collinwestgate/.ssh/id_rsa.pub into notepad in mgmt01  
+Be sure to remove the .ssh/known_hosts file!  
 
 SSH into jump from mgmt01:  
 sudo bash -c 'echo \<key\> > /home/collinwestgate/.ssh/authorized_keys'  
