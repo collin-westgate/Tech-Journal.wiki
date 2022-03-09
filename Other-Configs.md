@@ -13,7 +13,7 @@ ssh-keygen -t rsa -b 4096
 copy the contents of /home/collinwestgate/.ssh/id_rsa.pub into notepad in mgmt01  
 
 SSH into jump from mgmt01:  
-sudo bash -c 'echo \<key\> >> /home/collinwestgate/.ssh/authorized_keys'  
+sudo bash -c 'echo \<key\> > /home/collinwestgate/.ssh/authorized_keys'  
   
 sudo mkdir /home/collinwestgate/.ssh  
 chmod 700 /home/collinwestgate/.ssh  
