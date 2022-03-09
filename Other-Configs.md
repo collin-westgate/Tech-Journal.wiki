@@ -8,10 +8,9 @@ gateway4: 172.16.50.2
 In jump:  
 sudo adduser collinwestgate -disabled-password  
 
-In rw01:  
+In rw01 remoted from mgmt01:  
 ssh-keygen -t rsa -b 4096  
-sudo adduser collinw  
-su - collinw  
-mkdir ~/.ssh  
-sudo cp /home/collinwestgate/.ssh/id_rsa.pub /home/collinw/.ssh/authorized_keys  
-sudo passwd -d collinw  
+copy the contents of /home/collinwestgate/.ssh/id_rsa.pub into notepad in mgmt01  
+
+SSH into jump from mgmt01:  
+echo <key> >> ~/.ssh/authorized_keys  
