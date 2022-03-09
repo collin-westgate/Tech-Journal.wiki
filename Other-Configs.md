@@ -32,4 +32,15 @@ sudo nano /etc/rsyslog.d/sec350.conf
 auth,authpriv.* @172.16.200.10:1514;RSYSLOG_SyslogProtocol23Format  
 systemctl restart rsyslog  
   
-https://ubuntu.com/server/docs/network-dhcp
+  
+### Things to remember for assessment:  
+https://ubuntu.com/server/docs/network-dhcp  
+
+For Nginx:  
+let the machine out to the web via firewall to WAN  
+sudo apt update  
+sudo apt install nginx  
+'sudo ufw' for firewall stuff once nginx installed  
+sudo nano /var/www/html/index.html  
+  
+sudo systemctl restart/status nginx  
