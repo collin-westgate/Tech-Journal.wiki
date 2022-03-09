@@ -87,7 +87,7 @@ sudo systemctl restart rsyslog
   
 Had some difficulties with the installation documentation, a couple things being missing or not mentioned such as the default log-in or that the "action.auto_create_index: false" line for elasticsearch which you're supposed to uncomment isn't actually present, might be outdated. Also forgot to restart rsyslog once or twice, have to keep that in mind!
 
-### 5.2:  
+### 5.2 winlogbeat and sidecar configuration:  
   
 Open up 5044/tcp for log01 to allow winlogbeat:  
 
