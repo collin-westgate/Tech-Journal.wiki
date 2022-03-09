@@ -44,3 +44,9 @@ sudo apt install nginx
 sudo nano /var/www/html/index.html  
   
 sudo systemctl restart/status nginx  
+
+For SSH windows keypair:  
+ssh-keygen -b 4096  
+notepad C:\Users\collinwestgate/ssh/id_rsa.pub  
+  
+same process as above for new passwordless user  
