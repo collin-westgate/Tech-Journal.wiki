@@ -13,10 +13,10 @@ ssh-keygen -t rsa -b 4096
 copy the contents of /home/collinwestgate/.ssh/id_rsa.pub into notepad in mgmt01  
 
 SSH into jump from mgmt01:  
-echo \<key\> >> ~/.ssh/authorized_keys  
+sudo bash -c 'echo \<key\> >> /home/collinwestgate/.ssh/authorized_keys'  
   
 sudo mkdir /home/collinwestgate/.ssh  
-chmod 700 .ssh  
-chmod 600 .ssh/authorized_keys  
+chmod 700 /home/collinwestgate/.ssh  
+chmod 600 /home/collinwestgate/.ssh/authorized_keys  
 
 https://ubuntu.com/server/docs/network-dhcp
