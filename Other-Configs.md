@@ -3,8 +3,6 @@ sudo nano /etc/netplan/*.yaml
 
 addresses: [172.16.50.4/29]  
 gateway4: 172.16.50.2  
-nameservers:  
-        addresses: [172.16.50.2]
   
 ### Make passwordless account in Ubuntu:  
 ssh-keygen -t rsa -b 4096  
