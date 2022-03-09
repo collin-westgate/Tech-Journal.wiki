@@ -26,5 +26,6 @@ sudo chown collinwestgate /home/collinwestgate/.ssh/authorized_keys
 ### Send authentication events from jump to Graylog  
 sudo nano /etc/rsyslog.d/sec350.conf  
 auth,authpriv.* @172.16.200.10:1514;RSYSLOG_SyslogProtocol23Format  
+systemctl restart rsyslog  
   
 https://ubuntu.com/server/docs/network-dhcp
