@@ -5,6 +5,9 @@ addresses: [172.16.50.4/29]
 gateway4: 172.16.50.2  
   
 ### Make passwordless account in Ubuntu:  
+sudo adduser collinwes -disabled-password  
+
+
 ssh-keygen -t rsa -b 4096  
 sudo adduser collinw  
 su - collinw  
