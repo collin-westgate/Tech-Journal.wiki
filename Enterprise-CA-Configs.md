@@ -15,3 +15,21 @@ A good guide:  https://www.digitalocean.com/community/tutorials/how-to-set-up-an
   
 sudo dnf install epel-release  
 sudo dnf install easy-rsa  
+mkdir ~/easy-rsa  
+ln -s /usr/share/easy-rsa/3/* ~/easy-rsa/  
+chmod 700 /home/sammy/easy-rsa  
+cd ~/easy-rsa  
+./easyrsa init-pki  
+  
+nano vars  
+  
+set_var EASYRSA_REQ_COUNTRY    "US"  
+set_var EASYRSA_REQ_PROVINCE   "Vermont"  
+set_var EASYRSA_REQ_CITY       "Burlington"  
+set_var EASYRSA_REQ_ORG        "Champlain College"  
+set_var EASYRSA_REQ_EMAIL      "admin@sec350.net"  
+set_var EASYRSA_REQ_OU         "SEC350"  
+set_var EASYRSA_ALGO           "ec"  
+set_var EASYRSA_DIGEST         "sha512"  
+  
+
