@@ -15,5 +15,11 @@ run generate pki wireguard key-pair install interface wg0
   
 Edge01 Public Key:  
 dhm3TYmsXuQnyR4PyLR5gI3LIyfpN2b4mwQxXjVygBk=  
-
   
+### On traveler, tunnel config:  
+Address=10.0.99.100/32  
+  
+[Peer]  
+PublicKey=dhm3TYmsXuQnyR4PyLR5gI3LIyfpN2b4mwQxXjVygBk=  
+AllowedIPs=10.0.99.1/32, 172.16.200.0/28  
+Endpoint=10.0.17.1:51820  
