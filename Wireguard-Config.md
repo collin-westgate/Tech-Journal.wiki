@@ -13,5 +13,7 @@ set interfaces wireguard wg0 peer traveler-collinwestgate public-key Vopw6RrU0ag
 set interfaces wireguard wg0 port '51820'  
 run generate pki wireguard key-pair install interface wg0  
   
+Edge01 Public Key:  
+dhm3TYmsXuQnyR4PyLR5gI3LIyfpN2b4mwQxXjVygBk=  
 
   
