@@ -21,4 +21,4 @@ SEC-350:
 [ADDS via Powershell](https://github.com/collin-westgate/Tech-Journal/wiki/ADDS-via-Powershell)  
 [Other configs](https://github.com/collin-westgate/Tech-Journal/wiki/Other-Configs)  
 [Wireguard config](https://github.com/collin-westgate/Tech-Journal/wiki/Wireguard-Config)  
-[Rocky firewall](https://github.com/collin-westgate/Tech-Journal/wiki/Enterprise-CA-Configs)  
+[Enterprise CA Configs](https://github.com/collin-westgate/Tech-Journal/wiki/Enterprise-CA-Configs)  
