@@ -33,3 +33,18 @@ set_var EASYRSA_ALGO           "ec"
 set_var EASYRSA_DIGEST         "sha512"  
   
 ./easyrsa build-ca  
+  
+Get the certificate with cat ~/easy-rsa/pki/ca.crt    
+  
+### On nginx:  
+  
+Run 'export TERM=linux' to view nano/vim in powershell!  
+  
+Copy the certificate into /tmp/ca.crt 
+  
+sudo cp /tmp/ca.crt /usr/local/share/ca-certificates/  
+update-ca-certificates  
+  
+### Creating and signing certificate request:  
+sudo apt install openssl
+  
